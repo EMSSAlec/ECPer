@@ -1,0 +1,16 @@
+Graphical user interface
+    Buttons to browse for old documents and new document and combined folder location
+    Button for performing action of checking difference between the files
+    Scrollable previews of the two files that have been selected
+    Functionality where i can manually add or remove highlighted portions of the changes
+
+Change detection
+    Text extraction from the two PDFs
+    text processing such that its interpretable
+    difference of text comparison between the two files, and saving of location on PDF where this text change is
+    Image recongnition as a secondary layer, the pdf should page by page get image recongnition performed to highlight differences
+    If it is better performance, text recongnition can come after image recongnition
+
+Output files
+    A single PDF that combines page for page (old doc page 1, new doc page 1, old doc page 2, etc) with annotations of changes detected
+    The pdf should be saved with high resolutiuon
