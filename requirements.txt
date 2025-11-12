@@ -5,3 +5,5 @@ Pillow>=9.0
 scipy>=1.7.0  # optional but recommended for better matching
 scikit-image>=0.19.0  # optional for SSIM
 pytesseract>=0.3.10  # optional OCR fallback
+pymupdf4llm
+customtkinter
